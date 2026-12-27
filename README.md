@@ -36,7 +36,7 @@ AtlasAI는 기존 AI 웹사이트의 인터페이스와 기능을 그대로 유�
 
 기존 AtlasAI 웹사이트를 이용하려면 웹 버전을 방문하세요.
 
-- Website: [AtlasAI 공식 웹사이트](웹사이트주소를_여기에_입력)
+- Website: [AtlasAI 공식 웹사이트](https://script.google.com/macros/s/AKfycbxyNFp6-Y1fPf8XeN8ef3PhlFsP7MrOLE_kHjc6E1asFGfaYYk16DpkwHWATNyL4_XS/exec)
 
 ---
 
